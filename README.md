@@ -13,7 +13,7 @@ Variabel yang dibutuhkan backend:
 ```env
 PORT=3000
 BLYNK_BASE_URL=https://blynk.cloud
-BLYNK_AUTH_TOKEN=
+BLYNK_AUTH_TOKEN=YYBNOiybq5diqrWxonb8unoHCXgGaIHL
 BLYNK_MOISTURE_PIN=v0
 BLYNK_LIGHT_PIN=v1
 BLYNK_TIMEOUT_MS=8000
